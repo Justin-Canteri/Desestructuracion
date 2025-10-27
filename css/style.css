@@ -1,0 +1,9 @@
+main {
+    min-height: calc(100vh - 160px);
+  }
+
+  #contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
